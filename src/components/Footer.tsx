@@ -69,11 +69,6 @@ export default function Footer() {
                   Precisa de ajuda?
                 </Link>
               </li>
-              <li>
-                <Link href="/faq" className="text-blue-100 hover:text-highlight transition-colors font-medium">
-                  Perguntas Frequentes (FAQ)
-                </Link>
-              </li>
             </ul>
           </div>
 
