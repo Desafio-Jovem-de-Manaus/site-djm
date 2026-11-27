@@ -617,5 +617,90 @@
       }
     ],
     "id": 1795029172447
+  },
+  {
+    "numeroTermo": "TF 013/2026",
+    "orgao": "Secretaria de Estado da Assistência Social e Combate à Fome (SEAS)",
+    "cnpj": "04.275.046/0001-74",
+    "dataAssinatura": "2026-10-01",
+    "origem": "Edital Público Estadual",
+    "objeto": "Ofertar de forma continuada e programada Serviço da Proteção Social Especial de Média Complexidade por meio do Serviço Especializado em Abordagem Social, a 80 usuários, sendo: crianças, adolescentes, jovens, adultos, idosos e famílias que utilizam espaços públicos como forma de moradia, com a finalidade de assegurar trabalho social de abordagem e busca ativa que identifique situações de direitos violados (trabalho infantil, exploração sexual de crianças e adolescentes, situação de rua), como forma de proporcionar a inserção na rede de serviços socioassistenciais na perspectiva da garantia dos direitos.",
+    "valorTotal": 269400,
+    "inicioVigenciaOpcao": "outra",
+    "vigorInicioOutra": "2026-10-01",
+    "durationMeses": 12,
+    "vigorInicio": "2026-10-01",
+    "vigorFim": "2027-09-30",
+    "situacaoProjeto": "Projeto em Execução",
+    "modoPrestacao": "90",
+    "dataPrestacaoEspecifica": null,
+    "dataPrevistaPrestacao": "2027-12-29",
+    "dataApresentacaoPrestacao": null,
+    "parcelas": [
+      {
+        "descricao": "1ª Parcela",
+        "valor": 134700,
+        "dataEfetivacao": null
+      },
+      {
+        "descricao": "2ª Parcela",
+        "valor": 134700,
+        "dataEfetivacao": null
+      }
+    ],
+    "remuneracao": [
+      {
+        "funcao": "Coordenadora",
+        "valor": 40200
+      },
+      {
+        "funcao": "Administrador",
+        "valor": 36000
+      },
+      {
+        "funcao": "Assistente Administrativo",
+        "valor": 30000
+      },
+      {
+        "funcao": "Técnico de Nível Superior - Psicóloga",
+        "valor": 28800
+      },
+      {
+        "funcao": "Abordador 01",
+        "valor": 24000
+      },
+      {
+        "funcao": "Abordador 01",
+        "valor": 24000
+      },
+      {
+        "funcao": "Abordador 02",
+        "valor": 24000
+      }
+    ],
+    "encargosTrabalhisticos": [
+      {
+        "descricao": "INSS Patronal",
+        "valor": 41400
+      }
+    ],
+    "materialConsumo": [
+      {
+        "descricao": "Gênero Alimentício",
+        "valor": 13643.56
+      },
+      {
+        "descricao": "Material de Cama, Mesa e Banho",
+        "valor": 1280
+      },
+      {
+        "descricao": "Material de Limpeza e Produtos de Higienização",
+        "valor": 6076.44
+      }
+    ],
+    "bensPermanentes": [],
+    "servcosPessoaJuridica": [],
+    "aditivos": [],
+    "id": 1795799666641
   }
 ]
