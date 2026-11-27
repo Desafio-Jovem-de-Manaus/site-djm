@@ -20,7 +20,9 @@ export default function TermosPage() {
   
   const agrupados = SITUACAO_ORDEM.map(situacao => ({
     situacao,
-    termos: termos.filter(t => t.situacaoProjeto === situacao),
+    termos: termos
+      .filter(t => t.situacaoProjeto === situacao)
+      .sort((a, b) => new Date(a.dataAssinatura).getTime() - new Date(b.dataAssinatura).getTime()),
   })).filter(g => g.termos.length > 0);
 
   return (
