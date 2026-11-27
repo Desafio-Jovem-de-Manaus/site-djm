@@ -141,82 +141,69 @@
   },
   {
     "numeroTermo": "TF 013/2026",
-    "orgao": "Secretaria de Estado da Assistência Social e Combate à Fome (SEAS)",
+    "orgao": "Secretaria Municipal da Mulher, Assistência Social e Cidadania (SEMASC)",
     "cnpj": "04.275.046/0001-74",
-    "dataAssinatura": "2026-10-01",
-    "origem": "Edital Público Estadual",
-    "objeto": "Ofertar de forma continuada e programada Serviço da Proteção Social Especial de Média Complexidade por meio do Serviço Especializado em Abordagem Social, a 80 usuários, sendo: crianças, adolescentes, jovens, adultos, idosos e famílias que utilizam espaços públicos como forma de moradia, com a finalidade de assegurar trabalho social de abordagem e busca ativa que identifique situações de direitos violados (trabalho infantil, exploração sexual de crianças e adolescentes, situação de rua), como forma de proporcionar a inserção na rede de serviços socioassistenciais na perspectiva da garantia dos direitos.",
-    "valorTotal": 269400,
-    "inicioVigenciaOpcao": "outra",
-    "vigorInicioOutra": "2026-10-01",
-    "durationMeses": 12,
-    "vigorInicio": "2026-10-01",
-    "vigorFim": "2027-09-30",
+    "dataAssinatura": "2026-11-09",
+    "origem": "Emenda Parlamentar Municipal",
+    "objeto": "Acompanhamento e Orientação para Garantia de Direitos de Homens em Acolhimento Institucional, com atendimentos individuais, orientação de direitos e acompanhamento socioassistencial de homens adultos acolhidos, com capacidade de atendimento simultâneo de até 25 homens adultos. Recursos oriundos da Emenda Parlamentar Municipal nº 244/2025, de autoria do vereador Roberto Sabino.",
+    "valorTotal": 50000,
+    "inicioVigenciaOpcao": "recurso",
+    "vigorInicioOutra": null,
+    "durationMeses": 9,
+    "vigorInicio": "2026-11-27",
+    "vigorFim": "2027-08-27",
     "situacaoProjeto": "Projeto em Execução",
     "modoPrestacao": "90",
     "dataPrestacaoEspecifica": null,
-    "dataPrevistaPrestacao": "2027-12-29",
+    "dataPrevistaPrestacao": "2027-11-25",
     "dataApresentacaoPrestacao": null,
     "parcelas": [
       {
-        "descricao": "1ª Parcela",
-        "valor": 134700,
-        "dataEfetivacao": null
-      },
-      {
-        "descricao": "2ª Parcela",
-        "valor": 134700,
-        "dataEfetivacao": null
+        "descricao": "Parcela Única",
+        "valor": 50000,
+        "dataEfetivacao": "2026-11-27"
       }
     ],
     "remuneracao": [
       {
-        "funcao": "Coordenadora",
-        "valor": 40200
+        "funcao": "Coordenador do Projeto",
+        "valor": 19200
       },
       {
-        "funcao": "Administrador",
-        "valor": 36000
-      },
-      {
-        "funcao": "Assistente Administrativo",
-        "valor": 30000
-      },
-      {
-        "funcao": "Técnico de Nível Superior - Psicóloga",
-        "valor": 28800
-      },
-      {
-        "funcao": "Abordador 01",
-        "valor": 24000
-      },
-      {
-        "funcao": "Abordador 01",
-        "valor": 24000
-      },
-      {
-        "funcao": "Abordador 02",
-        "valor": 24000
+        "funcao": "Educador Social / Palestrante",
+        "valor": 9750
       }
     ],
     "encargosTrabalhisticos": [
       {
         "descricao": "INSS Patronal",
-        "valor": 41400
+        "valor": 5790
       }
     ],
     "materialConsumo": [
       {
         "descricao": "Gênero Alimentício",
-        "valor": 13643.56
+        "valor": 12506.75
       },
       {
-        "descricao": "Material de Cama, Mesa e Banho",
-        "valor": 1280
+        "descricao": "Descartáveis",
+        "valor": 276.95
       },
       {
-        "descricao": "Material de Limpeza e Produtos de Higienização",
-        "valor": 6076.44
+        "descricao": "Material de Expediente",
+        "valor": 368.1
+      },
+      {
+        "descricao": "Material de Higiene Pessoal",
+        "valor": 764.2
+      },
+      {
+        "descricao": "Material de Limpeza",
+        "valor": 1056.7
+      },
+      {
+        "descricao": "Vestuário",
+        "valor": 287.3
       }
     ],
     "bensPermanentes": [],
@@ -551,5 +538,84 @@
       }
     ],
     "id": 1795017077242
+  },
+  {
+    "numeroTermo": "TF 068/2025",
+    "orgao": "Fundo de Promoção Social e Erradicação da Pobreza (FPS)",
+    "cnpj": "04.275.046/0001-74",
+    "dataAssinatura": "2025-07-29",
+    "origem": "Edital Público Estadual",
+    "objeto": "Conjugação de recursos técnicos e financeiros dos partícipes, por meio de aquisição de material permanente, serviço de terceiros — pessoa física, despesas sociais e trabalhistas, de acordo com o Plano de Trabalho que passa a integrar o instrumento.",
+    "valorTotal": 190529.97,
+    "inicioVigenciaOpcao": "assinatura",
+    "vigorInicioOutra": null,
+    "durationMeses": 12,
+    "vigorInicio": "2025-07-29",
+    "vigorFim": "2026-07-28",
+    "situacaoProjeto": "Projeto em Execução",
+    "modoPrestacao": "90",
+    "dataPrestacaoEspecifica": null,
+    "dataPrevistaPrestacao": "2027-05-27",
+    "dataApresentacaoPrestacao": null,
+    "parcelas": [
+      {
+        "descricao": "Parcela Única",
+        "valor": 190529.97,
+        "dataEfetivacao": null
+      }
+    ],
+    "remuneracao": [
+      {
+        "funcao": "Coordenador (Psicóloga)",
+        "valor": 35940
+      },
+      {
+        "funcao": "Assistente Administrativo",
+        "valor": 18360
+      },
+      {
+        "funcao": "Monitor",
+        "valor": 14000
+      }
+    ],
+    "encargosTrabalhisticos": [
+      {
+        "descricao": "INSS Patronal",
+        "valor": 13660
+      }
+    ],
+    "materialConsumo": [],
+    "bensPermanentes": [
+      {
+        "descricao": "Equipamentos e Mobiliário",
+        "valor": 108569.97
+      }
+    ],
+    "servcosPessoaJuridica": [],
+    "aditivos": [
+      {
+        "vigorInicio": "2026-07-28",
+        "vigorFim": "2026-08-26",
+        "fimVigencia": "2026-08-26",
+        "valor": 0,
+        "remuneracao": [],
+        "encargosTrabalhisticos": [],
+        "materialConsumo": [],
+        "servcosPessoaJuridica": [],
+        "bensPermanentes": []
+      },
+      {
+        "vigorInicio": "2026-08-27",
+        "vigorFim": "2027-02-26",
+        "fimVigencia": "2027-02-26",
+        "valor": 0,
+        "remuneracao": [],
+        "encargosTrabalhisticos": [],
+        "materialConsumo": [],
+        "servcosPessoaJuridica": [],
+        "bensPermanentes": []
+      }
+    ],
+    "id": 1795029172447
   }
 ]
