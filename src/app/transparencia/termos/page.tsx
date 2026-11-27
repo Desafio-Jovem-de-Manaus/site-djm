@@ -1,8 +1,6 @@
 import { Termo, Aditivo, siglaOrgao, formatarDataBR, formatarMoeda, totalEquipeTermo, totalEncargosTermo, totalMaterialTermo, totalBensTermo, totalSPJTermo, totalEquipeAditivo, totalEncargosAditivo, totalMaterialAditivo, totalBensAditivo, totalSPJAditivo } from "@/lib/termos";
 import termosFomento from "@/data/termos-fomento.json";
 
-export const revalidate = 86400;
-
 const SITUACAO_ORDEM = [
   "Projeto em Execução",
   "Projeto Concluído - Em Prestação de Contas",
